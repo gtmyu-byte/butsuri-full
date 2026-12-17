@@ -1,0 +1,15 @@
+{
+  "name": "高校物理ラボ",
+  "short_name": "物理ラボ",
+  "description": "高校物理のシミュレーション・公式集・計算ドリル・一問一答。オフラインで使えます。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1b45d6",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
